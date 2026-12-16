@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.ui.Principal" stylesheets="@fogon.css" spacing="14" styleClass="pagina">
+  <Label text="Fogón Austral" styleClass="titulo"/>
+  <HBox spacing="10"><TextField fx:id="buscar" promptText="Buscar por código, cliente o RUT" HBox.hgrow="ALWAYS"/><ComboBox fx:id="filtro"/></HBox>
+  <TableView fx:id="tabla" VBox.vgrow="ALWAYS"><columns>
+    <TableColumn fx:id="codigo" text="Código" prefWidth="95"/>
+    <TableColumn fx:id="tipo" text="Tipo" prefWidth="110"/>
+    <TableColumn fx:id="cliente" text="Cliente" prefWidth="220"/>
+    <TableColumn fx:id="fecha" text="Fecha" prefWidth="95"/>
+    <TableColumn fx:id="estado" text="Estado" prefWidth="110"/>
+    <TableColumn fx:id="costo" text="Costo" prefWidth="110"/>
+    <TableColumn fx:id="abono" text="Abono" prefWidth="110"/>
+  </columns><placeholder><Label text="Sin eventos para mostrar"/></placeholder></TableView>
+  <HBox spacing="10">
+    <Button fx:id="registrarBtn" text="Registrar evento" onAction="#registrar" styleClass="primario"/>
+    <Button fx:id="editarBtn" text="Editar" onAction="#editar"/>
+    <Button fx:id="eliminarBtn" text="Eliminar" onAction="#eliminar"/>
+    <Button fx:id="actualizarBtn" text="Actualizar" onAction="#actualizar"/>
+  </HBox>
+  <Label fx:id="aviso" wrapText="true" styleClass="aviso"/>
+</VBox>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.ui.Formulario" stylesheets="@fogon.css" spacing="10" styleClass="pagina">
+  <Label fx:id="titulo" styleClass="titulo"/>
+  <ScrollPane fitToWidth="true" VBox.vgrow="ALWAYS"><content><GridPane hgap="16" vgap="7">
+    <columnConstraints><ColumnConstraints minWidth="155"/><ColumnConstraints hgrow="ALWAYS"/></columnConstraints>
+    <Label text="Tipo" GridPane.rowIndex="0"/>
+    <ComboBox fx:id="tipo" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+    <Label text="Identificador" GridPane.rowIndex="1"/>
+    <TextField fx:id="codigo" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+    <Label text="Fecha del evento" GridPane.rowIndex="2"/>
+    <DatePicker fx:id="fecha" editable="false" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+    <Label text="Invitados (10–500)" GridPane.rowIndex="3"/>
+    <TextField fx:id="invitados" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+    <Label text="Lugar" GridPane.rowIndex="4"/>
+    <TextField fx:id="lugar" GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+    <Label text="Estado" GridPane.rowIndex="5"/>
+    <ComboBox fx:id="estado" GridPane.rowIndex="5" GridPane.columnIndex="1"/>
+    <Label text="Horas de servicio" GridPane.rowIndex="6"/>
+    <TextField fx:id="horas" GridPane.rowIndex="6" GridPane.columnIndex="1"/>
+    <Label text="Incluye torta" GridPane.rowIndex="7"/>
+    <CheckBox fx:id="torta" GridPane.rowIndex="7" GridPane.columnIndex="1"/>
+    <Label text="Tema" GridPane.rowIndex="8"/>
+    <ComboBox fx:id="tema" GridPane.rowIndex="8" GridPane.columnIndex="1"/>
+    <Label text="Incluye animación" GridPane.rowIndex="9"/>
+    <CheckBox fx:id="animacion" GridPane.rowIndex="9" GridPane.columnIndex="1"/>
+    <Label text="Tipo de servicio" GridPane.rowIndex="10"/>
+    <ComboBox fx:id="servicio" GridPane.rowIndex="10" GridPane.columnIndex="1"/>
+    <Label text="Registrar cliente nuevo" GridPane.rowIndex="11"/>
+    <CheckBox fx:id="nuevoCliente" GridPane.rowIndex="11" GridPane.columnIndex="1"/>
+    <Label text="Cliente registrado" GridPane.rowIndex="12"/>
+    <ComboBox fx:id="cliente" GridPane.rowIndex="12" GridPane.columnIndex="1"/>
+    <Label text="RUT" GridPane.rowIndex="13"/>
+    <TextField fx:id="rut" promptText="12345678-5" GridPane.rowIndex="13" GridPane.columnIndex="1"/>
+    <Label text="Nombre completo" GridPane.rowIndex="14"/>
+    <TextField fx:id="nombre" GridPane.rowIndex="14" GridPane.columnIndex="1"/>
+    <Label text="Teléfono" GridPane.rowIndex="15"/>
+    <TextField fx:id="telefono" GridPane.rowIndex="15" GridPane.columnIndex="1"/>
+    <Label text="Correo" GridPane.rowIndex="16"/>
+    <TextField fx:id="correo" GridPane.rowIndex="16" GridPane.columnIndex="1"/>
+  </GridPane></content></ScrollPane>
+  <Label fx:id="aviso" wrapText="true" styleClass="aviso"/>
+  <HBox spacing="10">
+    <Button fx:id="guardarBtn" text="Guardar" onAction="#guardar" styleClass="primario"/>
+    <Button fx:id="cancelarBtn" text="Cancelar" onAction="#cerrar"/>
+  </HBox>
+</VBox>

@@ -1,0 +1,7 @@
+.root { -fx-font-family: "Segoe UI"; -fx-font-size: 14px; -fx-base: #faf5ec; -fx-accent: #98451f; -fx-focus-color: #98451f; }
+.pagina { -fx-padding: 20; -fx-background-color: #faf5ec; }
+.titulo { -fx-font-size: 26px; -fx-font-weight: bold; -fx-text-fill: #52301e; }
+.primario { -fx-background-color: #823e25; -fx-text-fill: white; -fx-padding: 6 15; }
+.aviso { -fx-text-fill: #902e20; }
+.scroll-pane, .scroll-pane > .viewport { -fx-background-color: transparent; }
+.grid-pane { -fx-padding: 3; }
